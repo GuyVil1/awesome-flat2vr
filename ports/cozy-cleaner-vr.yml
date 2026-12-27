@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "v0.2.1"
-version_date: "2026-12-23"
+version: "v0.3.0"
+version_date: "2026-12-24"
 download_url: https://github.com/WyldBitLabs/Cozy-Cleaner-VR/releases/latest
 source_url: https://github.com/WyldBitLabs/Cozy-Cleaner-VR
 license: unknown
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/WyldBitLabs/Cozy-Cleaner-VR
-last_checked: "2026-12-23"
+last_checked: "2026-12-27"

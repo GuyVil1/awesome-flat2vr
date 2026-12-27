@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "v0.1.0-rc1"
-version_date: "2026-12-23"
+version: "v0.1.2"
+version_date: "2026-12-26"
 download_url: https://github.com/endynamoo/rubiconvr/releases/latest
 source_url: https://github.com/endynamoo/rubiconvr
 license: MIT
@@ -33,4 +33,4 @@ reviews:
     url: https://www.youtube.com/watch?v=WuAktipH0Jk
 added_by: bot
 discovered_via: https://github.com/endynamoo/rubiconvr
-last_checked: "2026-12-23"
+last_checked: "2026-12-27"
