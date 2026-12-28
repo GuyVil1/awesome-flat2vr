@@ -49,10 +49,12 @@ const STATE_DIR = process.env.FLAT2VR_STATE || join(homedir(), '.local/state/fla
 const SEEN_FILE = join(STATE_DIR, 'seen.json');
 const TODAY = new Date().toISOString().slice(0, 10);
 const HC = process.env.FLAT2VR_HC_URL;
-// The Daemon cron runner kills a run at 25 min. Stop starting new extractions once this budget
-// is spent and leave the rest for tomorrow, so the run still commits what it found (2026-12-24).
+// A safety cap on run length: stop starting new extractions once this budget is spent and leave
+// the rest for tomorrow, so a slow run still commits what it found. The cron starts the run
+// detached (daily-detached.sh), so the Daemon runner's 25-min kill no longer applies; 16 min
+// left room for only 4 of 25 extractions on 2026-12-28, since link and bump checks come first.
 const STARTED = Date.now();
-const BUDGET_MS = Number(opt('--budget-min', process.env.FLAT2VR_BUDGET_MIN || '16')) * 60_000;
+const BUDGET_MS = Number(opt('--budget-min', process.env.FLAT2VR_BUDGET_MIN || '45')) * 60_000;
 const SOURCE_RETRY_MS = Number(process.env.FLAT2VR_SOURCE_RETRY_MS ?? 60_000);
 
 const sh = (cmd, a, o = {}) => execFileSync(cmd, a, { cwd: ROOT, encoding: 'utf8', ...o }).trim();
