@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "csgo-vr-r84.3"
-version_date: "2026-12-26"
+version: "csgo-vr-r94"
+version_date: "2026-12-28"
 download_url: https://github.com/Monsterdeadwood/CSGOVR/releases/latest
 source_url: https://github.com/Monsterdeadwood/CSGOVR
 license: unknown
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/Monsterdeadwood/CSGOVR
-last_checked: "2026-12-27"
+last_checked: "2026-12-28"

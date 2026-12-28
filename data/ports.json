@@ -1342,8 +1342,8 @@
     ],
     "controls": "6dof",
     "status": "beta",
-    "version": "vr-v0.5.0",
-    "version_date": "2026-11-10",
+    "version": "vr-v0.6.0",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/cmpayc/ArxLibertatisVR/releases/latest",
     "source_url": "https://github.com/cmpayc/ArxLibertatisVR",
     "homepage": "https://questports.vercel.app/ports/arx-libertatis-vr",
@@ -1375,7 +1375,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://questports.vercel.app/ports/arx-libertatis-vr",
-    "last_checked": "2026-11-11"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "assassins-creed-iv-black-flag-resynced-vr",
@@ -1861,7 +1861,7 @@
     "platform": "pcvr",
     "controls": "mixed",
     "status": "alpha",
-    "version": "v0.2.1",
+    "version": "v0.2.2",
     "version_date": "2026-12-27",
     "download_url": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer/releases/latest",
     "source_url": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer",
@@ -1895,7 +1895,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "battlefield-3-vrevamp",
@@ -1913,8 +1913,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "bf3-vr-campaign-and-vu-r17",
-    "version_date": "2026-12-22",
+    "version": "bf3-vr-campaign-and-vu-r21",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/latest",
     "source_url": "https://github.com/Monsterdeadwood/Battlefield-3-VRevamp",
     "license": "unknown",
@@ -1945,7 +1945,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Monsterdeadwood/Battlefield-3-VRevamp",
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "battlefield1-vr",
@@ -3524,8 +3524,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "vr-2026.12.10.2",
-    "version_date": "2026-12-11",
+    "version": "vr-2026.12.27.4",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/guideahon/BOTW-VR-RECOMP/releases/latest",
     "source_url": "https://github.com/guideahon/BOTW-VR-RECOMP",
     "license": "unknown",
@@ -3545,7 +3545,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/guideahon/BOTW-VR-RECOMP",
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "breachline-vr",
@@ -3566,8 +3566,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v1.0.0",
-    "version_date": "2026-12-26",
+    "version": "v1.1.0",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/adnaneserrai/Breachline-VR/releases/latest",
     "source_url": "https://github.com/adnaneserrai/Breachline-VR",
     "license": "GPL-3.0",
@@ -3588,7 +3588,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/adnaneserrai/Breachline-VR",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "breakpoint-vr",
@@ -5207,8 +5207,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "c2vr-x64-preview-20261222",
-    "version_date": "2026-12-22",
+    "version": "c2vr-x64-r9.10",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/Monsterdeadwood/C2VR/releases/latest",
     "source_url": "https://github.com/Monsterdeadwood/C2VR",
     "license": "unknown",
@@ -5239,7 +5239,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Monsterdeadwood/C2VR",
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "crysis-vr-winlatorxr",
@@ -5311,8 +5311,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "csgo-vr-r84.3",
-    "version_date": "2026-12-26",
+    "version": "csgo-vr-r94",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/Monsterdeadwood/CSGOVR/releases/latest",
     "source_url": "https://github.com/Monsterdeadwood/CSGOVR",
     "license": "unknown",
@@ -5330,7 +5330,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/Monsterdeadwood/CSGOVR",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "ctr-turbocharged-vr",
@@ -5495,8 +5495,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "0.3.2",
-    "version_date": "2026-12-22",
+    "version": "0.3.3",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/dariulone/cyberpunk-vr-port/releases/latest",
     "source_url": "https://github.com/dariulone/cyberpunk-vr-port",
     "license": "MIT",
@@ -5525,7 +5525,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://gist.github.com/elliotttate/7109af484e6f2c45792b1727841760bb",
-    "last_checked": "2026-12-23"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "d2r-vr-unleashed",
@@ -5746,8 +5746,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "b608",
-    "version_date": "2026-12-19",
+    "version": "b612",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/jrubimf/DarkProjectVR/releases/latest",
     "source_url": "https://github.com/jrubimf/DarkProjectVR",
     "license": "unknown",
@@ -5784,7 +5784,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "darkwatch-darker-vr",
@@ -8081,8 +8081,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.3.0",
-    "version_date": "2026-12-07",
+    "version": "v1.3.1",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate/releases/latest",
     "source_url": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate",
     "license": "unknown",
@@ -8123,7 +8123,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate",
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "f-e-a-r-vr",
@@ -12286,8 +12286,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "alpha-3",
-    "version_date": "2026-12-23",
+    "version": "alpha-4",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/andreystashev/hitman-2-silent-assassin-vr-showcase/releases/latest",
     "source_url": "https://github.com/andreystashev/hitman-2-silent-assassin-vr-showcase",
     "license": "unknown",
@@ -12316,7 +12316,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/andreystashev/hitman-2-silent-assassin-vr-showcase",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "hitman-blood-money-vr",
@@ -12698,84 +12698,6 @@
     "last_checked": "2026-12-18"
   },
   {
-    "slug": "hotd-scarlet-dawn-vr",
-    "name": "HOTD Scarlet Dawn VR",
-    "games": [
-      "House of the Dead: Scarlet Dawn"
-    ],
-    "category": "profile",
-    "authors": [
-      {
-        "name": "zuagamer-hash",
-        "url": "https://github.com/zuagamer-hash"
-      }
-    ],
-    "platform": "pcvr",
-    "controls": "6dof",
-    "status": "stable",
-    "version": "v2.1.0",
-    "version_date": "2026-12-22",
-    "download_url": "https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr/releases/latest",
-    "source_url": "https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr",
-    "license": "unknown",
-    "required_files": "Own copy of the House of the Dead: Scarlet Dawn arcade PC game folder (containing AMDaemon and Hodzero); SteamVR and Microsoft .NET 6 Desktop Runtime",
-    "known_bugs": [],
-    "notes": "Light-gun VR via UEVR with a native plugin, drag-and-drop installer, graphics presets and bindings for Steam Frame, Quest, Index and Vive controllers.",
-    "images": [
-      {
-        "game": "House of the Dead: Scarlet Dawn",
-        "file": "images/hotd-scarlet-dawn-vr/house-of-the-dead-scarlet-dawn.jpg",
-        "credit": "House of the Dead: Scarlet Dawn grid by hlebushek (SteamGridDB)",
-        "source_url": "https://www.steamgriddb.com/grid/367077"
-      }
-    ],
-    "reviews": [],
-    "added_by": "bot",
-    "discovered_via": "https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr",
-    "last_checked": "2026-12-23"
-  },
-  {
-    "slug": "hotd4-vr-rionrage",
-    "name": "HOTD4-VR-RionRage",
-    "games": [
-      "The House of the Dead 4"
-    ],
-    "category": "source-port",
-    "authors": [
-      {
-        "name": "zuagamer-hash",
-        "url": "https://github.com/zuagamer-hash"
-      }
-    ],
-    "platform": "standalone",
-    "headsets": [
-      "Steam Frame",
-      "Quest 3"
-    ],
-    "controls": "6dof",
-    "status": "stable",
-    "version": "v1.0",
-    "version_date": "2026-12-22",
-    "download_url": "https://github.com/zuagamer-hash/HOTD4-VR-RionRage/releases/latest",
-    "source_url": "https://github.com/zuagamer-hash/HOTD4-VR-RionRage",
-    "license": "MIT",
-    "required_files": "Own copy of the arcade game (elf, fs and drv folders; hod4M.elf with the specific SHA-256 listed in the README)",
-    "known_bugs": [],
-    "notes": "Modded build of the lindbergh-recomp-ports native HOTD4 VR port, adding stereo 3D tuning, a mod menu, auto reload and crash fixes.",
-    "images": [
-      {
-        "game": "The House of the Dead 4",
-        "file": "images/hotd4-vr-rionrage/the-house-of-the-dead-4.png",
-        "credit": "The House Of The Dead 4 grid by Jib (SteamGridDB)",
-        "source_url": "https://www.steamgriddb.com/grid/79987"
-      }
-    ],
-    "reviews": [],
-    "added_by": "bot",
-    "discovered_via": "https://github.com/zuagamer-hash/HOTD4-VR-RionRage",
-    "last_checked": "2026-12-23"
-  },
-  {
     "slug": "house-of-the-dead-overkill-vr",
     "name": "House of the Dead: Overkill VR",
     "games": [
@@ -13072,8 +12994,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.6.1",
-    "version_date": "2026-12-26",
+    "version": "v0.6.2",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/Homflattovr/HSFVR/releases/latest",
     "source_url": "https://github.com/Homflattovr/HSFVR",
     "license": "MIT",
@@ -13104,7 +13026,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Homflattovr/HSFVR",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "huntdown-overtime-diorama-pop-out-vr",
@@ -16269,8 +16191,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "metro2033-vr-campaign-r9",
-    "version_date": "2026-12-22",
+    "version": "metro2033-vr-campaign-r31",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/Monsterdeadwood/Metro2033VR/releases/latest",
     "source_url": "https://github.com/Monsterdeadwood/Metro2033VR",
     "license": "unknown",
@@ -16301,7 +16223,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Monsterdeadwood/Metro2033VR",
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "metroidprimeportvr-primedgun-v2",
@@ -17077,8 +16999,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.1-beta12-hotfix1",
-    "version_date": "2026-12-03",
+    "version": "v0.1-beta13",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/lesan0622/MWR-VR/releases/latest",
     "source_url": "https://github.com/lesan0622/MWR-VR",
     "license": "GPL-3.0",
@@ -17111,7 +17033,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-04"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "mystical-ninja-starring-goemon-vr",
@@ -17601,8 +17523,8 @@
     ],
     "platform": "pcvr",
     "status": "alpha",
-    "version": "v0.9.9",
-    "version_date": "2026-12-22",
+    "version": "v0.9.97",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/bldbrne-vr/bldbrne-vr/releases/latest",
     "source_url": "https://github.com/bldbrne-vr/bldbrne-vr",
     "license": "unknown",
@@ -17631,7 +17553,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/bldbrne-vr/bldbrne-vr",
-    "last_checked": "2026-12-23"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "ninja-assault-vr",
@@ -18954,8 +18876,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.9.13",
-    "version_date": "2026-12-26",
+    "version": "v0.9.14",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation/releases/latest",
     "source_url": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation",
     "license": "GPL-3.0",
@@ -18984,7 +18906,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "overlord",
@@ -20619,8 +20541,8 @@
     ],
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.2.0-beta15",
-    "version_date": "2026-12-24",
+    "version": "v1.2.0-beta17",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/vittorioromeo/quakevr/releases/latest",
     "source_url": "https://github.com/vittorioromeo/quakevr",
     "license": "GPL-2.0",
@@ -20649,7 +20571,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/vittorioromeo/quakevr",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "quake2quest",
@@ -23758,8 +23680,8 @@
     "platform": "pcvr",
     "controls": "gamepad",
     "status": "stable",
-    "version": "v1.0.0",
-    "version_date": "2026-12-27",
+    "version": "v1.0.1",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/smurren/ShelterVR/releases/latest",
     "source_url": "https://github.com/smurren/ShelterVR",
     "license": "MIT",
@@ -23788,7 +23710,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/smurren/ShelterVR",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "sherlock-holmes-the-awakened-vr-shvr",
@@ -24079,8 +24001,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "r577-launcher-1.2.46",
-    "version_date": "2026-12-26",
+    "version": "r601-launcher-1.2.57",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/Monsterdeadwood/SiegeVR/releases/latest",
     "source_url": "https://github.com/Monsterdeadwood/SiegeVR",
     "license": "unknown",
@@ -24109,7 +24031,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Monsterdeadwood/SiegeVR",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "signalis-vr",
@@ -25502,7 +25424,7 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.1",
+    "version": "v0.1.2",
     "version_date": "2026-12-27",
     "download_url": "https://github.com/MeWhenINameMyself/SpiderMan-WebOfShadows-Quest-VR/releases/latest",
     "source_url": "https://github.com/MeWhenINameMyself/SpiderMan-WebOfShadows-Quest-VR",
@@ -25525,7 +25447,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/MeWhenINameMyself/SpiderMan-WebOfShadows-Quest-VR",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "splatquest",
@@ -26719,7 +26641,7 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.3",
+    "version": "v0.4",
     "version_date": "2026-12-27",
     "download_url": "https://github.com/Charliebear31/tattletail-vr-quest/releases/latest",
     "source_url": "https://github.com/Charliebear31/tattletail-vr-quest",
@@ -26754,7 +26676,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Charliebear31/tattletail-vr-quest",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "team-fortress-2-vr-mod",
@@ -27132,8 +27054,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "installer-1.1.22",
-    "version_date": "2026-12-27",
+    "version": "installer-1.1.23-singularity-20261228",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/trilex07/TrilexModInstaller/releases/latest",
     "source_url": "https://github.com/trilex07/TrilexModInstaller",
     "license": "unknown",
@@ -27162,7 +27084,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "the-evil-within-2-vr",
@@ -27899,8 +27821,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "timeshift-vr-r136",
-    "version_date": "2026-12-22",
+    "version": "timeshift-vr-r150",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/Monsterdeadwood/TimeShiftVR/releases/latest",
     "source_url": "https://github.com/Monsterdeadwood/TimeShiftVR",
     "license": "unknown",
@@ -27926,7 +27848,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Monsterdeadwood/TimeShiftVR",
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "timesplitters-2-vr",
@@ -28150,8 +28072,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "1.3.2",
-    "version_date": "2026-12-26",
+    "version": "1.3.3",
+    "version_date": "2026-12-27",
     "download_url": "https://github.com/RototRobot/Tomb-Raider-Legend-VR-Port/releases/latest",
     "source_url": "https://github.com/RototRobot/Tomb-Raider-Legend-VR-Port",
     "license": "Apache-2.0",
@@ -28180,7 +28102,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/RototRobot/Tomb-Raider-Legend-VR-Port",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "tpvr",
@@ -28786,8 +28708,8 @@
     ],
     "controls": "mixed",
     "status": "beta",
-    "version": "v0.4.0-beta",
-    "version_date": "2026-12-24",
+    "version": "v0.5.0-beta",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp/releases/latest",
     "source_url": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
     "license": "MIT",
@@ -28816,7 +28738,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "umavr",
@@ -30903,8 +30825,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.97.447-pre-alpha",
-    "version_date": "2026-12-25",
+    "version": "v0.97.472-pre-alpha",
+    "version_date": "2026-12-28",
     "download_url": "https://github.com/CastleTroy28/Witcher3VR/releases/latest",
     "source_url": "https://github.com/CastleTroy28/Witcher3VR",
     "license": "proprietary",
@@ -30937,7 +30859,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/CastleTroy28/Witcher3VR",
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "slug": "withering-realms-vr",
