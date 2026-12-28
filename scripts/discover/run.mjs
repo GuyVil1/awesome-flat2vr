@@ -16,7 +16,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, appendFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { homedir } from 'node:os';
-import { loadPorts, ROOT } from '../lib.mjs';
+import { loadPorts, ROOT, validateEntry } from '../lib.mjs';
 import {
   applyBump,
   buildIndex,
@@ -25,6 +25,8 @@ import {
   githubRepo,
   isVersionBump,
   matchExisting,
+  persistentSourceFailures,
+  withRetry,
   toYaml,
   uniqueSlug,
 } from './core.mjs';
@@ -47,6 +49,11 @@ const STATE_DIR = process.env.FLAT2VR_STATE || join(homedir(), '.local/state/fla
 const SEEN_FILE = join(STATE_DIR, 'seen.json');
 const TODAY = new Date().toISOString().slice(0, 10);
 const HC = process.env.FLAT2VR_HC_URL;
+// The Daemon cron runner kills a run at 25 min. Stop starting new extractions once this budget
+// is spent and leave the rest for tomorrow, so the run still commits what it found (2026-12-24).
+const STARTED = Date.now();
+const BUDGET_MS = Number(opt('--budget-min', process.env.FLAT2VR_BUDGET_MIN || '16')) * 60_000;
+const SOURCE_RETRY_MS = Number(process.env.FLAT2VR_SOURCE_RETRY_MS ?? 60_000);
 
 const sh = (cmd, a, o = {}) => execFileSync(cmd, a, { cwd: ROOT, encoding: 'utf8', ...o }).trim();
 const git = (...a) => sh('git', a);
@@ -195,7 +202,10 @@ async function discover(ports, changes) {
   const candidates = [];
   for (const s of SOURCES) {
     try {
-      const got = await COLLECTORS[s]();
+      const got = await withRetry(() => COLLECTORS[s](), {
+        delayMs: SOURCE_RETRY_MS,
+        onRetry: (e) => console.error(`source ${s} failed (${e.message.split('\n')[0]}); retrying once`),
+      });
       log(`source ${s}: ${got.length} candidates`);
       candidates.push(...got);
     } catch (e) {
@@ -216,7 +226,11 @@ async function discover(ports, changes) {
     }
     const repo = c.noEnrich ? null : candidateRepo(c);
     if (repo && runKeys.has(repo)) continue;
-    if (extracted >= MAX_EXTRACT) {
+    if (extracted >= MAX_EXTRACT || Date.now() - STARTED > BUDGET_MS) {
+      if (!changes.overBudget && extracted < MAX_EXTRACT) {
+        changes.overBudget = true;
+        log(`time budget (${BUDGET_MS / 60_000} min) spent: deferring the remaining candidates to the next run`);
+      }
       changes.deferred++;
       continue;
     }
@@ -271,6 +285,21 @@ async function discover(ports, changes) {
         if ((entry.images?.length ?? 0) < entry.games.length) {
           seen[c.id] = { result: 'error', error: 'no image found', at: TODAY };
           log(`skip  ${entry.name}: no image found for every game, will retry`);
+          rmSync(join(ROOT, 'images', slug), { recursive: true, force: true });
+          continue;
+        }
+        // Enrichment adds images and reviews after finalizeEntry validated the entry. Re-check, so
+        // one bad field (a review with no channel, 2026-12-13) drops this port instead of failing
+        // the whole run's build.
+        const late = validateEntry(entry);
+        if (late.length) {
+          seen[c.id] = {
+            result: 'invalid',
+            reason: `schema after enrich: ${late.join('; ')}`,
+            attempts: (prior?.attempts ?? 0) + 1,
+            at: TODAY,
+          };
+          log(`drop  ${entry.name}: schema after enrich: ${late.join('; ')}`);
           rmSync(join(ROOT, 'images', slug), { recursive: true, force: true });
           continue;
         }
@@ -427,18 +456,35 @@ async function main() {
     warnings: changes.warnings,
     commit: commitUrl,
   };
+  const previous = lastRun();
   if (!DRY) {
     mkdirSync(STATE_DIR, { recursive: true });
     appendFileSync(join(STATE_DIR, 'runs.jsonl'), `${JSON.stringify(summary)}\n`);
   }
   log(JSON.stringify(summary, null, 2));
   if (flag('--notify')) notify(changes, commitUrl);
-  // A source that failed is a failed run (Linear comment via the cron card), but whatever
-  // the other sources found is already published above.
-  if (changes.warnings.some((w) => w.startsWith('source '))) {
+  // A source failing two runs in a row fails the run (Linear comment via the cron card, Healthchecks
+  // /fail); a one-day blip stays a warning in the summary. Whatever the other sources found is
+  // already published above.
+  const persistent = persistentSourceFailures(previous?.warnings, changes.warnings);
+  if (persistent.length) {
+    console.error(`source(s) failing two runs in a row: ${persistent.join(', ')}`);
     await ping('/fail', changes.warnings.join('\n'));
     process.exitCode = 2;
   } else await ping('', JSON.stringify(summary));
+}
+
+function lastRun() {
+  try {
+    const lines = readFileSync(join(STATE_DIR, 'runs.jsonl'), 'utf8').trim().split('\n').reverse();
+    for (const l of lines) {
+      const r = JSON.parse(l);
+      if (!r.dry) return r;
+    }
+  } catch {
+    /* no history yet */
+  }
+  return null;
 }
 
 if (!existsSync(join(ROOT, 'ports'))) throw new Error(`no ports/ under ${ROOT}`);

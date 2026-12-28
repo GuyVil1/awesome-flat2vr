@@ -244,7 +244,9 @@ function searchYouTube(query, n = 10) {
     .map((v) => ({
       id: v.id,
       title: v.title,
-      channel: v.channel ?? v.uploader,
+      channel: v.channel,
+      uploader: v.uploader,
+      uploader_id: v.uploader_id,
       duration: v.duration,
       views: v.view_count ?? 0,
     }));
@@ -260,8 +262,21 @@ export function findReviews(entry, max = 2) {
   }
   return [...found.values()]
     .sort((a, b) => b.views - a.views)
-    .slice(0, max)
-    .map((v) => ({ title: v.title, channel: v.channel, url: `https://www.youtube.com/watch?v=${v.id}` }));
+    .map(toReview)
+    .filter(Boolean)
+    .slice(0, max);
+}
+
+// The schema requires a channel on every review; yt-dlp's flat search sometimes omits it
+// (2026-12-13: a null channel failed the whole run). Fall back to the uploader, else drop the video.
+export function toReview(v) {
+  const channel = [v.channel, v.uploader, v.uploader_id].find((c) => typeof c === 'string' && c.trim());
+  if (!channel || !v.id || !v.title) return null;
+  return {
+    title: v.title,
+    channel: channel.trim(),
+    url: `https://www.youtube.com/watch?v=${v.id}`,
+  };
 }
 
 // Mutates and returns `entry`: adds `images` (one per game) and `reviews`. Writes

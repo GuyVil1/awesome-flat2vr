@@ -192,3 +192,28 @@ export function uniqueSlug(name, taken) {
   for (let i = 2; taken.has(slug); i++) slug = `${base}-${i}`;
   return slug;
 }
+
+// Retry a flaky call (a source collector) once more after `delayMs` before giving up.
+export async function withRetry(fn, { retries = 1, delayMs = 60_000, onRetry = () => {} } = {}) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await fn();
+    } catch (e) {
+      if (attempt >= retries) throw e;
+      onRetry(e, attempt + 1);
+      await new Promise((r) => setTimeout(r, delayMs));
+    }
+  }
+}
+
+// Sources named in `source <name>: …` warnings.
+export const failedSources = (warnings = []) => [
+  ...new Set(warnings.map((w) => /^source ([\w-]+):/.exec(w)?.[1]).filter(Boolean)),
+];
+
+// A source failing on one day is a blip (Reddit blocking Redlib, a timeout); it only fails the run
+// (and alerts) when the same source also failed on the previous run.
+export function persistentSourceFailures(previousWarnings, warnings) {
+  const before = new Set(failedSources(previousWarnings));
+  return failedSources(warnings).filter((s) => before.has(s));
+}
